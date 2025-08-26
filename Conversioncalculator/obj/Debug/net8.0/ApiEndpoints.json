@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "Conversioncalculator.Controllers.ConversionController",
+    "Method": "GetAll",
+    "RelativePath": "api/Conversion",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Conversioncalculator.Controllers.ConversionController",
+    "Method": "Create",
+    "RelativePath": "api/Conversion",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "conv",
+        "Type": "Conversioncalculator.Models.Convertae",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Conversioncalculator.Controllers.ConversionController",
+    "Method": "GetById",
+    "RelativePath": "api/Conversion/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Conversioncalculator.Controllers.ConversionController",
+    "Method": "Update",
+    "RelativePath": "api/Conversion/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "convs",
+        "Type": "Conversioncalculator.Models.Convertae",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Conversioncalculator.Controllers.ConversionController",
+    "Method": "Delete",
+    "RelativePath": "api/Conversion/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

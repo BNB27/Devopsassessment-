@@ -1,0 +1,6 @@
+@Conversioncalculator_HostAddress = http://localhost:5139
+
+GET {{Conversioncalculator_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

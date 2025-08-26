@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Asp.netcore\\Conversioncalculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C69FC9D6-39F1-45F7-9DC1-A6EF34623687}|Conversioncalculator\\Conversioncalculator.csproj|d:\\asp.netcore\\conversioncalculator\\conversioncalculator\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C69FC9D6-39F1-45F7-9DC1-A6EF34623687}|Conversioncalculator\\Conversioncalculator.csproj|solutionrelative:conversioncalculator\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69FC9D6-39F1-45F7-9DC1-A6EF34623687}|Conversioncalculator\\Conversioncalculator.csproj|d:\\asp.netcore\\conversioncalculator\\conversioncalculator\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69FC9D6-39F1-45F7-9DC1-A6EF34623687}|Conversioncalculator\\Conversioncalculator.csproj|solutionrelative:conversioncalculator\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69FC9D6-39F1-45F7-9DC1-A6EF34623687}|Conversioncalculator\\Conversioncalculator.csproj|d:\\asp.netcore\\conversioncalculator\\conversioncalculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69FC9D6-39F1-45F7-9DC1-A6EF34623687}|Conversioncalculator\\Conversioncalculator.csproj|solutionrelative:conversioncalculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69FC9D6-39F1-45F7-9DC1-A6EF34623687}|Conversioncalculator\\Conversioncalculator.csproj|d:\\asp.netcore\\conversioncalculator\\conversioncalculator\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C69FC9D6-39F1-45F7-9DC1-A6EF34623687}|Conversioncalculator\\Conversioncalculator.csproj|solutionrelative:conversioncalculator\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FFC4693-DB72-4B30-A9A9-D2BAFCC56157}|Currencytest\\Currencytest.csproj|d:\\asp.netcore\\conversioncalculator\\currencytest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FFC4693-DB72-4B30-A9A9-D2BAFCC56157}|Currencytest\\Currencytest.csproj|solutionrelative:currencytest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69FC9D6-39F1-45F7-9DC1-A6EF34623687}|Conversioncalculator\\Conversioncalculator.csproj|d:\\asp.netcore\\conversioncalculator\\conversioncalculator\\controllers\\conversioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69FC9D6-39F1-45F7-9DC1-A6EF34623687}|Conversioncalculator\\Conversioncalculator.csproj|solutionrelative:conversioncalculator\\controllers\\conversioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69FC9D6-39F1-45F7-9DC1-A6EF34623687}|Conversioncalculator\\Conversioncalculator.csproj|d:\\asp.netcore\\conversioncalculator\\conversioncalculator\\migrations\\20250710061929_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69FC9D6-39F1-45F7-9DC1-A6EF34623687}|Conversioncalculator\\Conversioncalculator.csproj|solutionrelative:conversioncalculator\\migrations\\20250710061929_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69FC9D6-39F1-45F7-9DC1-A6EF34623687}|Conversioncalculator\\Conversioncalculator.csproj|d:\\asp.netcore\\conversioncalculator\\conversioncalculator\\migrations\\20250710061743_ini.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69FC9D6-39F1-45F7-9DC1-A6EF34623687}|Conversioncalculator\\Conversioncalculator.csproj|solutionrelative:conversioncalculator\\migrations\\20250710061743_ini.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69FC9D6-39F1-45F7-9DC1-A6EF34623687}|Conversioncalculator\\Conversioncalculator.csproj|d:\\asp.netcore\\conversioncalculator\\conversioncalculator\\models\\convertae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69FC9D6-39F1-45F7-9DC1-A6EF34623687}|Conversioncalculator\\Conversioncalculator.csproj|solutionrelative:conversioncalculator\\models\\convertae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 246,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\Asp.netcore\\Conversioncalculator\\Conversioncalculator\\Dockerfile",
+              "RelativeDocumentMoniker": "Conversioncalculator\\Dockerfile",
+              "ToolTip": "D:\\Asp.netcore\\Conversioncalculator\\Conversioncalculator\\Dockerfile",
+              "RelativeToolTip": "Conversioncalculator\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-26T10:41:19.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\Asp.netcore\\Conversioncalculator\\Currencytest\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Currencytest\\UnitTest1.cs",
+              "ToolTip": "D:\\Asp.netcore\\Conversioncalculator\\Currencytest\\UnitTest1.cs",
+              "RelativeToolTip": "Currencytest\\UnitTest1.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T10:04:57.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20250710061929_init.cs",
+              "DocumentMoniker": "D:\\Asp.netcore\\Conversioncalculator\\Conversioncalculator\\Migrations\\20250710061929_init.cs",
+              "RelativeDocumentMoniker": "Conversioncalculator\\Migrations\\20250710061929_init.cs",
+              "ToolTip": "D:\\Asp.netcore\\Conversioncalculator\\Conversioncalculator\\Migrations\\20250710061929_init.cs",
+              "RelativeToolTip": "Conversioncalculator\\Migrations\\20250710061929_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T06:19:29.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20250710061743_ini.cs",
+              "DocumentMoniker": "D:\\Asp.netcore\\Conversioncalculator\\Conversioncalculator\\Migrations\\20250710061743_ini.cs",
+              "RelativeDocumentMoniker": "Conversioncalculator\\Migrations\\20250710061743_ini.cs",
+              "ToolTip": "D:\\Asp.netcore\\Conversioncalculator\\Conversioncalculator\\Migrations\\20250710061743_ini.cs",
+              "RelativeToolTip": "Conversioncalculator\\Migrations\\20250710061743_ini.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T06:17:43.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Asp.netcore\\Conversioncalculator\\Conversioncalculator\\Program.cs",
+              "RelativeDocumentMoniker": "Conversioncalculator\\Program.cs",
+              "ToolTip": "D:\\Asp.netcore\\Conversioncalculator\\Conversioncalculator\\Program.cs",
+              "RelativeToolTip": "Conversioncalculator\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T06:16:54.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Asp.netcore\\Conversioncalculator\\Conversioncalculator\\appsettings.json",
+              "RelativeDocumentMoniker": "Conversioncalculator\\appsettings.json",
+              "ToolTip": "D:\\Asp.netcore\\Conversioncalculator\\Conversioncalculator\\appsettings.json",
+              "RelativeToolTip": "Conversioncalculator\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-10T06:15:52.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConversionController.cs",
+              "DocumentMoniker": "D:\\Asp.netcore\\Conversioncalculator\\Conversioncalculator\\Controllers\\ConversionController.cs",
+              "RelativeDocumentMoniker": "Conversioncalculator\\Controllers\\ConversionController.cs",
+              "ToolTip": "D:\\Asp.netcore\\Conversioncalculator\\Conversioncalculator\\Controllers\\ConversionController.cs",
+              "RelativeToolTip": "Conversioncalculator\\Controllers\\ConversionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T06:00:19.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Convertae.cs",
+              "DocumentMoniker": "D:\\Asp.netcore\\Conversioncalculator\\Conversioncalculator\\Models\\Convertae.cs",
+              "RelativeDocumentMoniker": "Conversioncalculator\\Models\\Convertae.cs",
+              "ToolTip": "D:\\Asp.netcore\\Conversioncalculator\\Conversioncalculator\\Models\\Convertae.cs",
+              "RelativeToolTip": "Conversioncalculator\\Models\\Convertae.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T05:59:42.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "D:\\Asp.netcore\\Conversioncalculator\\Conversioncalculator\\Data\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "Conversioncalculator\\Data\\AppDBContext.cs",
+              "ToolTip": "D:\\Asp.netcore\\Conversioncalculator\\Conversioncalculator\\Data\\AppDBContext.cs",
+              "RelativeToolTip": "Conversioncalculator\\Data\\AppDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T05:59:06.359Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

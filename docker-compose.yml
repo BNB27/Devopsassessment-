@@ -1,0 +1,6 @@
+services:
+  conversioncalculator:
+    image: ${DOCKER_REGISTRY-}conversioncalculator
+    build:
+      context: .
+      dockerfile: Conversioncalculator/Dockerfile
